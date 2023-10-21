@@ -32,4 +32,10 @@ GPIO 8 to NSS
 
 # antenna for the LoRa RFM95 modules
 one could use many types of antenna but for the sake of simplicity we will use a straight solid copper wire antenna.
-The size of your antenna is going to be dependent on what frequency you will be using. you can calculate the length you your antenna using the following formula.
+The size of your antenna is going to be dependent on what frequency you will be using. the length of the antenna should be 1/4 of the wavelength. you can calculate the wavelength using the following formula. 
+![image](https://github.com/DowneyX/LoRa-DataCon/assets/57352505/d53cc241-2f81-404d-9006-28c684680172)
+
+or you can use the values we calculated for you.
+- 433MHz: 173.1 mm
+- 868MHz: 86.3 mm
+- 915MHz 8.19 cm
