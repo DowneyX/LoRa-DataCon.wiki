@@ -1,7 +1,8 @@
 Welcome to the official documentation for our LoRa (Long-Range) network project. In this comprehensive guide, you will find all the information you need to understand, set up, and operate our LoRa network. Whether you are a developer, engineer, or enthusiast, this documentation is designed to assist you in exploring the possibilities of long-range wireless communication for sensor data.
 
 # Overview
-
+Our LoRa network is structured as follows:
+![image](https://github.com/DowneyX/LoRa-DataCon/assets/57352505/71d27a1e-bc77-4e4f-b078-beda57ac2212)
 
 In this diagram, we have illustrated the key components of our LoRa network. Let's dive deeper into each element.
 
