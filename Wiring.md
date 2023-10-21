@@ -44,7 +44,7 @@ your antenna should be 1/4 the size of the wavelength. you could calculate this 
 Alternatively, we have provided precalculated lengths for common LoRa frequencies:
 - 433MHz: 173.1 mm
 - 868MHz: 86.3 mm
-- 915MHz 8.19 cm
+- 915MHz: 81.9 mm
 
 By following these wiring instructions, you'll ensure proper connections between your components, allowing your LoRa network to function smoothly and efficiently.
 
