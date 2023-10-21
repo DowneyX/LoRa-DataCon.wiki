@@ -36,11 +36,12 @@ In this section, we provide detailed instructions for wiring the key components 
 
 # antenna for the LoRa RFM95 modules
 one could use many types of antenna but for the sake of simplicity we will use a straight solid copper wire antenna.
-The length of your antenna depends on the frequency you will be using. You can calculate the antenna length using the following formula:
+The length of your antenna depends on the wavelength you will be using. You can calculate the wavelength using the following formula:
 
 ![image](https://github.com/DowneyX/LoRa-DataCon/assets/57352505/d53cc241-2f81-404d-9006-28c684680172)
 
-Alternatively, here are precalculated lengths for common LoRa frequencies:
+your antenna should be 1/4 the size of the wavelength. you could calculate this yourself or
+Alternatively, we have provided precalculated lengths for common LoRa frequencies:
 - 433MHz: 173.1 mm
 - 868MHz: 86.3 mm
 - 915MHz 8.19 cm
