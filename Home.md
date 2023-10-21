@@ -3,7 +3,7 @@ Welcome to the official documentation for our LoRa (Long-Range) network project.
 # Navigation
 
 To help you navigate through this documentation, we have organized it into several sections, each focusing on specific aspects of our LoRa network project:
-- **overview:**
+- **overview:** Get an in-depth understanding of our LoRa network project, its objectives, and the benefits it offers.
 - **hardware:** Learn about the key hardware components used in our network, including LoRa modules, microcontrollers, sensors, the central processor, and antennas.
 - **software:** Explore the software setup required for each component, including firmware for microcontrollers, LoRa configuration, and central processor software.
-- **wiring:** 
+- **wiring:** Learn how to connect and wire the components in your LoRa network, ensuring a seamless and reliable connection.
