@@ -15,7 +15,7 @@ The LoRa RFM95 modules are key to our long-range communication network. These tr
 The ESP32 microcontroller serves as the brain of our sensor nodes. It is a versatile micro controller known for its Wi-Fi and Bluetooth capabilities, making it a suitable choice for collecting and transmitting data from the BME280 sensor to the LoRa transceivers.
 
 ## BME280 Sensor
-The BME280 sensor is employed to measure environmental parameters, including temperature, humidity, and pressure. we transmit this data to the processor via the Lora modules
+The BME280 sensor is employed to measure environmental parameters, including temperature, humidity, and pressure. we will be using this sensor to gather the data to transmit the processor via the Lora modules. you are free to use other types of sensors.
 
 ## Raspberry Pi 4
 The Raspberry Pi 4 serves as the central processor in our LoRa network. It is a powerful single-board computer that can process and store incoming data and interface with external systems to provide insights and actions based on the received information
