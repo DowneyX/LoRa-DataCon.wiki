@@ -21,4 +21,4 @@ The BME280 sensor is employed to measure environmental parameters, including tem
 The Raspberry Pi 4 serves as the central processor in our LoRa network. It is a powerful single-board computer that can process and store incoming data and interface with external systems to provide insights and actions based on the received information
 
 ## Solid Copper Wire
-the solid copper wire will be serve as the antenna for the LoRa rfm95 module. 
+the solid copper wire will be serve as the antenna for the LoRa rfm95 module in our guide. you are free to use other types of antennas.
