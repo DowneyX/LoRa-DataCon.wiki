@@ -13,7 +13,7 @@ Here's how to do it:
 ## ESP32 software
 After installing the firmware, you can set up the LoRa client software as follows:
 
-Download the LoRa-client Files: Access the LoRa-client files from our repository [here](https://github.com/DowneyX/LoRa-DataCon/tree/main/lora-client) repository. 
+Download the LoRa-client Files: Access the LoRa-client files from our repository [here](https://github.com/DowneyX/LoRa-DataCon/tree/main/lora-client). 
 
 Transfer Files: Transfer these files to your ESP32 using tools like ampy or any other utility that allows you to manage files on your ESP32. You can customize the message interval or other parameters in the config.py or main.py file to suit your needs.
 
